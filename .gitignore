@@ -1,0 +1,15 @@
+# esp-idf built binaries
+build/
+build_*_*/
+
+# idf-component-manager output
+dependencies.lock
+
+# Don't track managed components
+managed_components/
+
+# pytest-embedded log folder
+pytest_embedded_log/
+
+# Dont track old configurations
+sdkconfig.old
